@@ -1,0 +1,1 @@
+# Faradiva-Ahmad_122230045_Peta-Produktivitas-Padi-2020
